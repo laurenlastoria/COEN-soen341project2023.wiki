@@ -3,10 +3,10 @@ The implementation involves developing a proper user interface to accommodate th
 
 ## **Risks**
 ### Job postings not well organized  
-Probability: 
+**Probability:**
 Medium
 
-**Impact: **
+**Impact:**
 High (It could be challenging for students to navigate through the website, making the process of looking for postings harder)
 
 **Countermeasures:**
