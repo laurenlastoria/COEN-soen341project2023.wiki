@@ -9,4 +9,4 @@
 ### Sprint 2 User Stories
 1.	As a student user, I want to be able to browse for available postings to apply for internships. 
 2.	As an employer user, I want to be able to create postings to look for potential candidate. 
-3.As a student user, I want to be able to  manage my profile to facilitate my application process.
+3. As a student user, I want to be able to  manage my profile to facilitate my application process.
