@@ -6,10 +6,10 @@ The implementation involves developing a proper user interface to accommodate th
 Probability: 
 Medium
 
-Impact: 
+**Impact: **
 High (It could be challenging for students to navigate through the website, making the process of looking for postings harder)
 
-Countermeasures:
+**Countermeasures:**
 * Implement a CLEAR interface (Well-structured and easy to understand) with relevant and useful filters (to Improve efficiency) 
 * Have function that reviews the job posting to ensure the core quality (Such as verifying that the job is in the correct category)
 
