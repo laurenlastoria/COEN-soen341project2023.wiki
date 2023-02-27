@@ -16,7 +16,7 @@ High (It could be challenging for students to navigate through the website, maki
 
 
 
-2. ### Platform having technical issues
+### 2. Platform having technical issues
 **Probability:**
 High
 
