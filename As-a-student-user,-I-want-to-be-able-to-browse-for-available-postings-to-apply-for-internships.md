@@ -17,4 +17,16 @@ High (It could be challenging for students to navigate through the website, maki
 
 
 ### Platform having technical issues
+**Probability:**
+High
+
+**Impact:**
+High (User won't be able to access to the main core feature of the website)
+
+**Countermeasures:**
+* Have regular testing + maintenance to identify bugs that could happen.
+* Have a backup server to allow the student to still have access to the job postings
+
+
+
 
