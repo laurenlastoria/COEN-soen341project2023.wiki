@@ -1,12 +1,6 @@
 # Welcome to the COEN-soen341project2023 wiki!
 
-### Sprint 1 User Stories
-1.	As a user I would like to have an account to manage my job applications
-2.	As a user I would like to filter the jobs by industry/field/requirement
-3.	As a user I would like to have a favorites section to save the job applications
-4.	As a user I would like to upload my cover letters and resumes to my profile
+# Project Description 
+The main objective of this project is to provide students and employers an easy way to undertake the work force. Employers will be able to create job postings and provide a description of the perfect candidates for their available positions. Students will be able to upload their personal resumes and cover letters as well as update their profile to apply to postings.
 
-### Sprint 2 User Stories
-1.	As a student user, I want to be able to browse for available postings to apply for internships. 
-2.	As an employer user, I want to be able to create postings to look for potential candidates. 
-3. As a student user, I want to be able to  manage my profile to facilitate my application process.
+## Main Features
