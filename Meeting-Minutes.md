@@ -1,6 +1,7 @@
 The team's decisions and thought process when completing the project for each meeting are shown below
 
-#Meeting Minutes
+# Meeting Minutes Sprint 1
+## January 27th
 - Updated the roles on the README file
 
 - Updated the strengths for each member on the README file
