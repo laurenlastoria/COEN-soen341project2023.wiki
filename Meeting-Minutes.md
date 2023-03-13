@@ -47,3 +47,8 @@ Back
 	- Referenced with issue?
 
 # Meeting Minutes Sprint 2
+## February 20th 
+
+- Discussed task breakdown for Sprint 2 
+- Discussed the story points and assigned values to each user story
+
