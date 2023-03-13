@@ -87,3 +87,24 @@ Back
 - Discussed task breakdown for Sprint 2 
 - Discussed the story points and assigned values to each user story
 
+# Meeting Minutes Sprint 3
+## March 13th
+- Task breakdown for Sprint 3
+
+New user stories: 
+- Student can apply
+- Employer can select applicant 
+- When account created (when user sets up username and password) take user to page where they update information (different for student/employer)
+- Student can update location, skills, education
+- Employer can update postings, company name, etc
+
+- Discussed the story points for the user story
+
+TASKS 
+- File organization (Matthew)
+- Acceptance tests (Anna) 
+- wiki organization (Lauren)
+- student/employer signup page (Nadim)
+- student receive acceptance and apply to postings (Lauren)
+- employer choose and applicant for postings (Matthew)
+- Need to plan testing (Anna)
