@@ -1,0 +1,1 @@
+The team's decisions and thought process when completing the project for each meeting are shown below
