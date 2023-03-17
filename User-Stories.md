@@ -11,6 +11,39 @@ The user stories implemented in each sprint will be presented below.
 2. As an employer user, I want to be able to create postings to look for potential candidates. 
 3. As a student user, I want to be able to  manage my profile to facilitate my application process.
 
+### 1. As a student user, I want to be able to browse for available postings to apply for internships
+#### **User story point estimation: 3**
+The implementation involves developing a proper user interface to accommodate the search for postings, as well as integrating a database to store and retrieve them while the user researches. The user interface should be intuitive, and the backend should be able to contain a large number of postings. Hence, there is a certain dependency on the tasks as the server must handle the user requests by using the database.
+
+### **Risks**
+#### 1. Job postings not well organized  
+**Probability:**
+Medium
+
+**Impact:**
+High (It could be challenging for students to navigate the website, making the process of looking for postings harder)
+
+**Countermeasures:**
+* Implement a CLEAR interface (Well-structured and easy to understand) with relevant and useful filters (to improve efficiency) 
+* Have function that reviews the job posting to ensure the core quality (Such as verifying that the job is in the correct category)
+
+
+
+
+#### 2. Platform having technical issues
+**Probability:**
+High
+
+**Impact:**
+High (User won't be able to access to the main core feature of the website)
+
+**Countermeasures:**
+* Have regular testing and maintenance to identify bugs that could happen.
+* Have a backup server to allow the student to still have access to the job postings
+
+
+
+
 # Sprint 3 User Stories
 1. As a student, I want to be able to apply to job postings created by employers and receive notifications if the employer selects me for an interview.
 2. As an employer, I want to be able to select the perfect candidate from the applicants on a specific posting.
