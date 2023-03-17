@@ -7,7 +7,7 @@ It is a software testing that evaluates its compliance with the specific require
 Link to Travis CI testing: .....
 
 # Unit Testing
-All the features described in the wiki will have unit test that will cover different possible scenarios of the functions used. 
+All the features described in the User stories and Additional feature section will each have a unit test that will cover different possible scenarios of the functions used. 
 Unit testing will be made automatically using PHPUnit and TravisCI
 
 Link to Travis CI testing: .....
