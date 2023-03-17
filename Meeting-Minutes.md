@@ -54,7 +54,7 @@ Back
 - Update README file
 
 - Found the website name and colour theme for the website
-	- "Job Hunt" white background blue/purple accents
+	- "TalentHub" white background blue/purple accents
 
 - created new user stories and broke down tasks
 - put the user stories in wiki instead of word doc
