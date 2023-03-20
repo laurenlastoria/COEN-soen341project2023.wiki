@@ -108,3 +108,17 @@ TASKS
 - student receive acceptance and apply to postings (Lauren)
 - employer choose and applicant for postings (Matthew)
 - Need to plan testing (Anna)
+
+## March 20th
+- Discussed the issue where users aren't immediately logged in after creating an account.
+_ Discussed the issue for students updating their profile. After creating their account, students will be notified when certain fields of their profile are empty.
+
+- Discussed plans for Sprint 3 and task distribution as well as things that must be completed by the end of the sprint.
+Such as;
+- Testing
+- Separation between student and employer, basically two versions of the website, employers shouldn't have the option to apply to postings and students shouldn't have the option to create postings
+- Students will be notified when they are selected for an interview
+- Employers can select one person from a list of candidates on a specific posting.
+
+- Discussed ways in which we can manage all of the applicants for each postings and how we can maintain all of this information in the database. 
+
