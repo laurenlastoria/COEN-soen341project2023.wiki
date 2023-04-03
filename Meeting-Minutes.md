@@ -126,7 +126,13 @@ Such as;
 ## April 3rd 
 - Set up a general overview for the work needed to be done in Sprint 4 as well as a time line until the end of the project
 - Set up an expected date of completion so that work on the final report can begin
+- Discussed testing and how the tests will be designed
+- The core features were also looked at to see how they will be enhanced
+- Core feature 3: When a posting is deleted it must be removed from the database so that it will no longer be visible to the student user
+- Finally, we reviewed the organization of our repo, the code files, as well as our wiki and enforcing the creation of issues whenever a problem is discovered and branching off the issues for better productivity.
+
 - Discussed additional features and their progress
+
 Additional features:
 - Students will have a page where they can see all of the postings they have applied to
 - Students can also favourite certain postings that they wish to go back to later
