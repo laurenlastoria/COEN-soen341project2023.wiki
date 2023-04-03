@@ -122,3 +122,16 @@ Such as;
 
 - Discussed ways in which we can manage all of the applicants for each postings and how we can maintain all of this information in the database. 
 
+# Meeting Minutes Sprint 4
+## April 3rd 
+- Set up a general overview for the work needed to be done in Sprint 4 as well as a time line until the end of the project
+- Set up an expected date of completion so that work on the final report can begin
+- Discussed additional features and their progress
+Additional features:
+- Students will have a page where they can see all of the postings they have applied to
+- Students can also favourite certain postings that they wish to go back to later
+
+- Discussed testing and how the tests will be designed
+- The core features were also looked at to see how they will be enhanced
+- Core feature 3: When a posting is deleted it must be removed from the database so that it will no longer be visible to the student user
+- Finally, we reviewed the organization of our repo, the code files, as well as our wiki and our enforcing the creation of issues whenever a problem is discovered and branching off the issues for better productivity.
