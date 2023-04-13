@@ -181,3 +181,85 @@ The implementation involves a user interface, a database to store the user’s p
 **Countermeasures:**
 * Have a user guide to help new users navigate the website.
 * Conduct tests before actually launching the website to identify interface problems
+
+# Sprint 4 User Stories
+1. As a student I want to be able to keep track of all my applications from my profile page.
+2. As a student, I want to be able to favourite certain postings so that I can review them at a later time.
+3. As an employer, if I want to delete one of my postings, it must be deleted from every instance where it's displayed.
+
+## 1. As a student I want to be able to keep track of all my applications from my profile page.
+**User story point estimation: 7**
+
+The implementation of this user story is complex because it requires a user interface, a new database table to hold all of the applications made by all students users, and must also prevent student users from applying to the same posting more than once. Furthermore, it must also keep track of the status of the application to then notify the student user if they have been selected for an interview. For these reasons, the tasks involved in this user story are more demanding. 
+
+**Risks**
+1. Student may not see their notification  
+
+**Probability:** Medium
+
+**Impact:** High (If the student does not check their dashboard frequently, they will not be notified that they have been selected for an interview)
+
+**Countermeasures:**
+-  Implement a notification that will send a message to the student user via email when they have been selected for an interview
+
+2. May not know how to retrieve their applications list from the profile page
+
+**Probability:** Medium
+
+**Impact:** High (Student may not want to utilize our website since they cannot find the list of applications they have made and they will not be able to keep track of all the applications their making on the website)
+
+**Countermeasures:**
+- Upon Login, implement a tutorial on where everything can be found on the website
+- Make the Dashboard dropdown menu (which is where the applications list page is found) more evident to the user
+
+
+## 2. As a student, I want to be able to favourite certain postings so that I can review them at a later time.
+**User story point estimation: 7**
+
+The implementation of this user story is very similar to the applications list described in user story #1. The implementation requires a user interface, a new table in the database to hold all of the favourited postings by every student user, and finally must also remove entries from this table when a student user decides to remove a posting from their favourite list.  There are several tasks required to complete this user story, hence the story point estimation the team has provided.
+
+**Risks**
+1. Postings may get removed incorrectly  
+
+**Probability:** Low
+
+**Impact:** Medium (The student will still see the posting in their favourite list)
+
+**Countermeasures:**
+-  Have error checks in the backend code to prevent faulty data being saved to the database
+
+2. May be difficult to find the favourites list
+
+**Probability:** Medium
+
+**Impact:** High (Students may not want to use the website if they cannot find what they are looking for)
+
+**Countermeasures:**
+- Make the Favourites list page more apparent on the profile page as opposed to it being a drop-down menu in the navigation bar
+- After creating an account and logging in, take the user through a mini tour of the website for easy accessibility to certain features
+
+## 3. As an employer, if I want to delete one of my postings, it must be deleted from every instance where it's displayed.
+**User story point estimation: 6**
+
+The implementation of this user story required a user interface where the employer can easily find their list of postings and remove the ones that are no longer valid or no longer available. It also requires access to the "applications", "favourites", and "postings" table in the database so that when the posting is removed by the employer, it is removed everywhere it can be displayed. The user story in question requires retrieving information from several databases and removing specific entries from each table and has been assigned a story point accordingly.
+
+**Risks**
+1. Posting may not be deleted everywhere (if there are several users that have favourites a particular posting, if that posting is deleted, it may not delete all the rows associated to this posting)  
+
+**Probability:** Medium
+
+**Impact:** High (The student will still be able to access this posting when in reality it is no longer available)
+
+**Countermeasures:**
+-  Have error checks in the backend code to prevent faulty data being saved to the database
+
+2. List of postings may not update properly after deleting a posting
+
+**Probability:** Low
+
+**Impact:** Medium (Employer will still be able to see the posting they deemed unnecessary)
+
+**Countermeasures:**
+- Implement error codes to ensure that the queries used to remove the posting everywhere in the database is working as expected
+
+
