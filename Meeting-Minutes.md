@@ -141,3 +141,9 @@ Additional features:
 - The core features were also looked at to see how they will be enhanced
 - Core feature 3: When a posting is deleted it must be removed from the database so that it will no longer be visible to the student user
 - Finally, we reviewed the organization of our repo, the code files, as well as our wiki and our enforcing the creation of issues whenever a problem is discovered and branching off the issues for better productivity.
+
+## April 12th
+- Discussed what everyone has been working on 
+- Discussed whatever code and issues needed to be completed before the end of the project. However, for the most part all the coding left to do is mostly fine tuning the front end
+- Planned the presentation and report, distributed the parts evenly so that everyone has an equal part
+- finalized the project and created a timeline to complete the presentation, final report, and wrap up any coding left
