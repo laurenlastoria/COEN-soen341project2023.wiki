@@ -10,6 +10,13 @@ It is a software testing that evaluates its compliance with the specific require
 All the features described in the User stories and Additional feature section will each have a unit test that will cover different possible scenarios of the functions used. 
 Unit testing will be made automatically using PHPUnit and Actions in GitHub
 
+# Static Analysis Tool
+Codacy is a static analysis tool that can automates code reviews by providing code style analysis, code coverage, and issue tracking.This tool runs automatically on the codebase, linked to our github. All information, such as the code coverage, code style compliance, and open issue is directly shown on their dashboard attached with recommended solutions.
+
+Our overall grade given from the tool is C ; which is acceptable as it is greater than 60%
+
+
+
 
 
 
